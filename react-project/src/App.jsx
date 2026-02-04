@@ -2,6 +2,8 @@
 
 import Hero from "./Components/Hero/Hero"
 import Navbar from "./Components/Navbar/Navbar"
+import Programs from "./Components/Programs/Programs"
+import Title from "./Components/Title/Title"
 
 function App() {
 
@@ -9,6 +11,10 @@ function App() {
     <>
    <Navbar/>
    <Hero/>
+   <div className="container">
+    <Title subtitle='Our Programs' title='What We Offer'/>
+   <Programs/>
+   </div>
     </>
   )
 }
