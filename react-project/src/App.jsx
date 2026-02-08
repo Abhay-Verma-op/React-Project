@@ -5,6 +5,7 @@ import Campus from "./Components/Campus/Campus"
 import Hero from "./Components/Hero/Hero"
 import Navbar from "./Components/Navbar/Navbar"
 import Programs from "./Components/Programs/Programs"
+import Testimonials from "./Components/Testimonials/Testimonials"
 import Title from "./Components/Title/Title"
 
 function App() {
@@ -19,6 +20,8 @@ function App() {
    <About/>
     <Title subtitle='Gallery' title='Campus Photos'/>
 <Campus/>
+    <Title subtitle='TESTIMONIALS' title='What Student Says'/>
+    <Testimonials/>
    </div>
     </>
   )
