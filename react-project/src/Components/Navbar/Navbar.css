@@ -26,3 +26,55 @@ nav ul li{
     background-color: rgb(135, 34, 135);
     transition: 0.5s;
 }
+
+.menu-icon{
+    display: none;
+}
+/* media query */
+
+@media (max-width:1000px) {
+    .logo{
+        max-width: 140px;
+    }
+    .nav ul li{
+        margin: 10px 15px;
+    }
+}
+@media (max-width:920px) {
+    nav{
+        padding: 15px 0;
+    }
+    nav ul{
+        position: fixed;
+        top: 0;
+        right: 0;
+        bottom: 0;
+        background: purple;
+        z-index: -1;
+        width: 200px;
+        padding-top: 70px;
+        transition: 0.5s;
+    }
+    nav ul li{
+        display: block;
+        margin: 20px 37px ;
+        text-align: center;
+    }
+  /* .btn{
+    display: inline-block;
+    width: auto;  Button Contact Us Problem
+} */
+   
+.menu-icon{
+    display: block;
+    width: 30px;
+    cursor: pointer;
+    /* height: auto; */
+    height: auto;
+    z-index: 11;
+    /* z-index: -1; */
+}
+.hide-mobile-menu{
+    right: -200px;
+}
+}
